@@ -87,3 +87,15 @@ footer a { color: var(--purple); }
   .hero h1 { font-size: 42px; }
   .brand { font-size: 42px; }
 }
+
+/* Book preview carousel: cover first, then the preview pages. */
+.carousel{position:relative;aspect-ratio:1/1;overflow:hidden;background:#fff;border-radius:10px 10px 0 0}
+.carousel .slide{position:absolute;inset:0;display:none}
+.carousel .slide.active{display:block}
+.carousel .slide img{width:100%;height:100%;object-fit:cover;display:block}
+.car-btn{position:absolute;top:50%;transform:translateY(-50%);width:34px;height:34px;border-radius:50%;border:0;background:rgba(255,255,255,.85);color:#5b2a86;font-size:22px;line-height:1;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.25);z-index:2}
+.car-btn.prev{left:8px}
+.car-btn.next{right:8px}
+.car-dots{position:absolute;bottom:8px;left:0;right:0;display:flex;gap:6px;justify-content:center;z-index:2}
+.car-dots .dot{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.6);border:1px solid rgba(91,42,134,.4);cursor:pointer}
+.car-dots .dot.active{background:#5b2a86}
