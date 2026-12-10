@@ -54,6 +54,7 @@ h2 { font-family: 'Caveat', cursive; font-size: 40px; color: var(--purple); marg
 .cover .ages { font-size: 13px; margin-top: 8px; font-weight: 700; }
 .card .body { padding: 16px 18px 18px; }
 .card .body p { font-size: 15px; }
+.cover-img img { width: 100%; display: block; }
 .tag { display: inline-block; margin-top: 12px; font-size: 12px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; background: var(--purple-soft); color: var(--purple); padding: 5px 10px; border-radius: 999px; }
 
 .c-purple { background: var(--purple-soft); }
