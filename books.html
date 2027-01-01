@@ -21,7 +21,7 @@
   <section>
     <h2>Our Books</h2>
     <p class="lede">Sixty children's books across eight series, plus journals and guides — stories, journals, and guides for little hearts, busy grown-ups, and everyone learning to lead with purpose.</p>
-    <div class="note">Pre-order printed copies for $12.99 each — full 6-book series $69.99, full 10-book series $114.99. No payment is taken today; we email your final invoice with shipping before mailing. Read in DimmiVU Story Nook, and watch Brightwood read-alongs on DimmiVU Kids.</div>
+    <div class="note">Kids books: pre-order printed copies for $12.99 each — full 6-book series $69.99, full 10-book series $114.99. No payment is taken today; we email your final invoice with shipping before mailing. Read in DimmiVU Story Nook, and watch Brightwood read-alongs on DimmiVU Kids. Gift books, journals, leadership and grown-up titles will be digital copies — price to confirm.</div>
   </section>
 
   <section>
@@ -212,7 +212,6 @@
 <div class="card"><div class="cover"><img src="covers/power-voice-cover.svg" alt="The Power of Your Voice cover" style="width:100%;height:100%;object-fit:cover"></div><div class="body"><p>The Power of Your Voice — </p></div></div>
 <div class="card"><div class="cover c-navy t-navy"><div class="series">Leadership</div><div class="title">52 Weeks of Leadership Wisdom</div></div><div class="body"><p>A year of weekly leadership wisdom.</p><span class="tag">Read in Story Nook</span></div></div>
 </div></section>
-<section><h2>For Grown-Ups · In DimmiVU Story Nook</h2><p class="lede">Women, Becoming (including A Woman Rediscovered), Motherhood, and more — read in the Story Nook. Covers and previews only here, never the whole book.</p><p><a class="btn" href="https://dimbrightideas.com/storybook-reader/">Open DimmiVU Story Nook</a></p></section>
 </main>
 <footer class="wrap">
   <p>© 2027 Dana Lindo · D.I.M. Bright Pages</p>
@@ -275,9 +274,9 @@ document.querySelectorAll("section").forEach(function(sec){
   if(!title)return;var body=card.querySelector(".body");if(!body)return;
   var wrap=document.createElement("div");wrap.className="book-btns";
   wrap.innerHTML='<a class="bb-read" href="https://dimbrightideas.com/storybook-reader/">Read in Story Nook</a>';
-  var pre=document.createElement("button");pre.className="bb-pre";pre.type="button";pre.textContent="Pre-order Printed Copy — $12.99";
+  if(size){var pre=document.createElement("button");pre.className="bb-pre";pre.type="button";pre.textContent="Pre-order Printed Copy — $12.99";
   pre.onclick=function(){var f=cart.find(function(x){return x.title===title&&x.series===series});if(f)f.qty++;else cart.push({title:title,series:series,seriesSize:size,qty:1});save();pre.textContent="Added to Cart ✓";setTimeout(function(){pre.textContent="Pre-order Printed Copy — $12.99"},1400);};
-  wrap.appendChild(pre);
+  wrap.appendChild(pre);}else{var dig=document.createElement("button");dig.className="bb-pre";dig.type="button";dig.disabled=true;dig.style.opacity=".65";dig.style.cursor="not-allowed";dig.textContent=title==="How to Make Personalized Gifts at Home"?"Digital Copy — $10":"Digital Copy — price to confirm";wrap.appendChild(dig);}
   if(series.indexOf("Bright Minds")>-1&&YT[idx]){var a=document.createElement("a");a.className="bb-watch";a.href=YT[idx];a.target="_blank";a.rel="noopener";a.textContent="▶ Watch Read-Along";wrap.appendChild(a);}
   body.appendChild(wrap);});});
 var ov=document.getElementById("cartOverlay");
