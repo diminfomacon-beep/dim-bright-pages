@@ -210,7 +210,7 @@
 
 <section><h2>Leadership &amp; Growing</h2><div class="cards">
 <div class="card"><div class="cover"><img src="covers/power-voice-cover.svg" alt="The Power of Your Voice cover" style="width:100%;height:100%;object-fit:cover"></div><div class="body"><p>The Power of Your Voice — </p></div></div>
-<div class="card"><div class="cover c-navy t-navy"><div class="series">Leadership</div><div class="title">52 Weeks of Leadership Wisdom</div></div><div class="body"><p>A year of weekly leadership wisdom.</p><span class="tag">Read in Story Nook</span></div></div>
+<div class="card"><div class="cover c-navy t-navy"><div class="series">Leadership</div><div class="title">52 Weeks of Leadership Wisdom</div></div><div class="body"><p>A year of weekly leadership wisdom.</p></div></div>
 </div></section>
 </main>
 <footer class="wrap">
@@ -273,7 +273,7 @@ document.querySelectorAll("section").forEach(function(sec){
   if(st)title=st.textContent.replace(/^Book \d+ — /,"").trim();else if(ti)title=ti.textContent.trim();else if(img)title=img.alt.replace(/, cover$/,"").replace(/ cover$/,"");
   if(!title)return;var body=card.querySelector(".body");if(!body)return;
   var wrap=document.createElement("div");wrap.className="book-btns";
-  wrap.innerHTML='<a class="bb-read" href="https://dimbrightideas.com/storybook-reader/">Read in Story Nook</a>';
+  if(size)wrap.innerHTML='<a class="bb-read" href="https://dimbrightideas.com/storybook-reader/">Read in Story Nook</a>';
   if(size){var pre=document.createElement("button");pre.className="bb-pre";pre.type="button";pre.textContent="Pre-order Printed Copy — $12.99";
   pre.onclick=function(){var f=cart.find(function(x){return x.title===title&&x.series===series});if(f)f.qty++;else cart.push({title:title,series:series,seriesSize:size,qty:1});save();pre.textContent="Added to Cart ✓";setTimeout(function(){pre.textContent="Pre-order Printed Copy — $12.99"},1400);};
   wrap.appendChild(pre);}else{var dig=document.createElement("button");dig.className="bb-pre";dig.type="button";dig.disabled=true;dig.style.opacity=".65";dig.style.cursor="not-allowed";dig.textContent=title==="How to Make Personalized Gifts at Home"?"Digital Copy — $10":"Digital Copy — price to confirm";wrap.appendChild(dig);}
