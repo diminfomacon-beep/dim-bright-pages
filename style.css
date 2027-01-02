@@ -187,3 +187,12 @@ header.site nav a.active{background:#5b2a86;color:#fff}
 .explore-card img{width:150px;height:150px;object-fit:cover;border-radius:36px;border:3px solid #c9a24b;box-shadow:0 8px 22px rgba(61,29,99,.18);overflow:hidden;background:#fff}
 @media(max-width:800px){header.site{padding:48px 120px 40px}header.site .brand{font-size:34px}.open-book{padding:56px 130px;min-height:360px}.open-book h1{font-size:34px}.open-book h1 span{font-size:22px}.banner-title.books-banner{padding:52px 120px}}
 @media(max-width:560px){header.site{padding:38px 58px 30px}header.site .brand{font-size:28px}header.site nav a{padding:5px 9px;font-size:13px}.open-book{padding:42px 62px;min-height:330px}.open-book h1{font-size:27px}.open-book p{font-size:13px}.banner-title.books-banner{padding:40px 60px}.banner-title.books-banner h2{font-size:34px}.series-row{grid-template-columns:84px 1fr}.series-img{width:84px;height:64px}.series-row .btn{grid-column:2;justify-self:start}}
+
+/* Dana Jan1 late: remade vintage frame, small books/lanterns sides, beige no purple bg, text fits */
+body{background:#fffaf0}
+header.site,.open-book,.banner-title.books-banner{background:url('home-assets/vintage-frame-banner.svg') center/100% 100% no-repeat;border:0;box-shadow:none;border-radius:0}
+header.site{padding:72px 110px 64px}
+.open-book{padding:84px 120px 78px;min-height:440px}
+.banner-title.books-banner{padding:76px 110px}
+@media(max-width:800px){header.site{padding:56px 72px 48px}.open-book{padding:64px 78px;min-height:380px}.banner-title.books-banner{padding:58px 72px}}
+@media(max-width:560px){header.site{padding:44px 46px 38px}.open-book{padding:50px 48px;min-height:340px}.banner-title.books-banner{padding:46px 46px}}
