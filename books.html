@@ -20,8 +20,8 @@
 <main class="wrap">
   <section>
     <h2>Our Books</h2>
-    <p class="lede">Sixty children's books across eight series, plus journals and guides — stories, journals, and guides for little hearts, busy grown-ups, and everyone learning to lead with purpose.</p>
-    <div class="note">Kids books: pre-order printed copies for $12.99 each — full 6-book series $69.99, full 10-book series $114.99. No payment is taken today; we email your final invoice with shipping before mailing. Read in DimmiVU Story Nook, and watch Brightwood read-alongs on DimmiVU Kids. Gift books, journals, leadership and grown-up titles will be digital copies — price to confirm.</div>
+    <p class="lede">Sixty children's books across eight series, plus journals and guides — stories, journals, and guides for little hearts, busy adults, and everyone learning to lead with purpose.</p>
+    <div class="note">Kids books: pre-order printed copies for $12.99 each — full 6-book series $69.99, full 10-book series $114.99. No payment is taken today; we email your final invoice with shipping before mailing. Read in DimmiVU Story Nook, and watch Brightwood read-alongs on DimmiVU Kids. Gift books, journals, leadership and adult titles are digital copies — $10 each.</div>
   </section>
 
   <section>
@@ -258,7 +258,7 @@ document.querySelectorAll("section").forEach(function(sec){
   if(size)wrap.innerHTML='<a class="bb-read" href="https://dimbrightideas.com/storybook-reader/">Read in Story Nook</a>';
   if(size){var pre=document.createElement("button");pre.className="bb-pre";pre.type="button";pre.textContent="Pre-order Printed Copy — $12.99";
   pre.onclick=function(){var f=cart.find(function(x){return x.title===title&&x.series===series});if(f)f.qty++;else cart.push({title:title,series:series,seriesSize:size,qty:1});save();pre.textContent="Added to Cart ✓";setTimeout(function(){pre.textContent="Pre-order Printed Copy — $12.99"},1400);};
-  wrap.appendChild(pre);}else{var dig=document.createElement("button");dig.className="bb-pre";dig.type="button";dig.disabled=true;dig.style.opacity=".65";dig.style.cursor="not-allowed";dig.textContent=title==="How to Make Personalized Gifts at Home"?"Digital Copy — $10":"Digital Copy — price to confirm";wrap.appendChild(dig);}
+  wrap.appendChild(pre);}else{var dig=document.createElement("button");dig.className="bb-pre";dig.type="button";dig.disabled=true;dig.style.opacity=".65";dig.style.cursor="not-allowed";dig.textContent="Digital Copy — $10";wrap.appendChild(dig);}
   if(series.indexOf("Bright Minds")>-1&&YT[idx]){var a=document.createElement("a");a.className="bb-watch";a.href=YT[idx];a.target="_blank";a.rel="noopener";a.textContent="▶ Watch Read-Along";wrap.appendChild(a);}
   body.appendChild(wrap);});});
 var ov=document.getElementById("cartOverlay");
