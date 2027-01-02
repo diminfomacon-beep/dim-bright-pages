@@ -116,3 +116,17 @@ body{background:linear-gradient(180deg,#fffaf0,#fffdf6 320px)}
 .bio-card{background:#fff;border:1px solid #eadfc8;border-left:6px solid #c98a0b;border-radius:20px;padding:28px;box-shadow:0 12px 32px rgba(91,42,134,.08)}
 .bio-card p{margin-top:12px}
 
+
+/* Vintage C+B Jan 1 2027: deep green/gold banner, parchment double border */
+header.site{margin-top:18px;background:radial-gradient(circle at 50% 0,#2f5d4c,#173d30 68%);color:#f3e5bb;text-align:center;padding:34px 22px 10px;border:10px double #c9a24b;box-shadow:0 14px 35px rgba(23,61,48,.28),inset 0 0 0 2px #173d30,inset 0 0 0 4px rgba(232,207,143,.55)}
+header.site .brand{font-family:'Playfair Display',serif;font-size:52px;font-weight:800;color:#f7e7bd;line-height:1.05;text-shadow:0 2px 0 rgba(0,0,0,.35)}
+header.site .brand small{font-family:'Nunito',sans-serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#dcc27e;margin-top:8px}
+header.site .brand::after{content:"❦  ✦  ❦";display:block;color:#c9a24b;letter-spacing:8px;font-size:16px;margin-top:12px}
+header.site nav{padding:14px 0 18px}
+header.site nav a{color:#f3e5bb;border:1px solid #c9a24b;border-radius:999px;font-family:'Playfair Display',serif}
+header.site nav a:hover{border-color:#e8cf8f;background:rgba(201,162,75,.18)}
+header.site nav a.active{background:#c9a24b;color:#173d30}
+.hero h1,h2{font-family:'Playfair Display',serif;color:#173d30}
+.hero h1 em{color:#9a6a12}
+h2{border-bottom:3px double #c9a24b;padding-bottom:6px}
+@media(max-width:600px){header.site .brand{font-size:38px}header.site{border-width:7px;padding:26px 12px 6px}}
