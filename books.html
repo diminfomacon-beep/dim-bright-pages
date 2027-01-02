@@ -232,7 +232,7 @@ document.querySelectorAll('.carousel').forEach(function(car){
 <button id="cartClose" type="button" style="width:100%;margin-top:10px;border:0;border-radius:999px;padding:12px;font-weight:800;cursor:pointer">Keep Shopping</button></div></div>
 <script>
 (function(){
-var YT=["https://youtu.be/Ft_juFyBSKU","https://youtu.be/SHYl_jOp6rA","https://youtu.be/TbFGKCvRJsI"];
+var YT=["https://youtu.be/Ft_juFyBSKU","https://youtu.be/SHYl_jOp6rA","https://youtu.be/TbFGKCvRJsI","https://youtu.be/NLPlasu-gzE"];
 var cart=JSON.parse(localStorage.getItem("bpCart")||"[]");
 function save(){localStorage.setItem("bpCart",JSON.stringify(cart));render();}
 function totals(){var sub=cart.reduce(function(s,x){return s+x.qty*12.99},0),saveAmt=0,by={};
