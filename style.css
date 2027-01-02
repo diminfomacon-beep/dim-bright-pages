@@ -167,3 +167,23 @@ header.site .brand{font-size:50px}
 .explorer img{height:230px;object-fit:cover;object-position:top}
 .explore-card img{border-radius:28px;object-fit:cover}
 @media(max-width:700px){.series-row{grid-template-columns:1fr}.series-img{width:100%}.open-book{padding:54px 22px}header.site{border-radius:28px;padding:42px 14px 26px}}
+
+/* Dana fixes Jan1 evening: small series pics, collages, rounded icon, Once Upon Bookshelf vintage banner */
+header.site,.open-book,.banner-title.books-banner{background:url('home-assets/vintage-bookshelf-banner.svg') center/100% 100% no-repeat;border:0;box-shadow:none}
+header.site{padding:64px 250px 52px;border-radius:0}
+header.site .brand{color:#3d1d63;text-shadow:none;font-size:44px}
+header.site .brand small{color:#7a5a22}
+header.site .byline{color:#5b2a86}
+header.site nav a{color:#3d1d63;background:rgba(255,248,231,.88);border:1px solid #c9a24b}
+header.site nav a.active{background:#5b2a86;color:#fff}
+.open-book{padding:76px 270px 70px;border-radius:0;color:#3d1d63;min-height:430px;display:flex;flex-direction:column;justify-content:center}
+.open-book h1{color:#3d1d63;font-size:46px;text-shadow:none}
+.open-book h1 span{font-size:28px;color:#7a5a22}
+.open-book p{background:none;padding:0;margin:14px auto 0;font-size:16px}
+.banner-title.books-banner{padding:72px 250px;border-radius:0}
+.banner-title.books-banner h2{color:#3d1d63;text-shadow:none;font-size:48px}
+.series-row{grid-template-columns:110px 1fr auto;gap:18px;padding:14px 4px}
+.series-img{width:110px;height:82px;aspect-ratio:auto;object-fit:cover;border-radius:12px}
+.explore-card img{width:150px;height:150px;object-fit:cover;border-radius:36px;border:3px solid #c9a24b;box-shadow:0 8px 22px rgba(61,29,99,.18);overflow:hidden;background:#fff}
+@media(max-width:800px){header.site{padding:48px 120px 40px}header.site .brand{font-size:34px}.open-book{padding:56px 130px;min-height:360px}.open-book h1{font-size:34px}.open-book h1 span{font-size:22px}.banner-title.books-banner{padding:52px 120px}}
+@media(max-width:560px){header.site{padding:38px 58px 30px}header.site .brand{font-size:28px}header.site nav a{padding:5px 9px;font-size:13px}.open-book{padding:42px 62px;min-height:330px}.open-book h1{font-size:27px}.open-book p{font-size:13px}.banner-title.books-banner{padding:40px 60px}.banner-title.books-banner h2{font-size:34px}.series-row{grid-template-columns:84px 1fr}.series-img{width:84px;height:64px}.series-row .btn{grid-column:2;justify-self:start}}
