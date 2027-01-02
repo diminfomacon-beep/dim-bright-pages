@@ -99,3 +99,20 @@ footer a { color: var(--purple); }
 .car-dots{position:absolute;bottom:8px;left:0;right:0;display:flex;gap:6px;justify-content:center;z-index:2}
 .car-dots .dot{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.6);border:1px solid rgba(91,42,134,.4);cursor:pointer}
 .car-dots .dot.active{background:#5b2a86}
+
+/* Elegant author refresh Jan 1 2027 */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap');
+body{background:linear-gradient(180deg,#fffaf0,#fffdf6 320px)}
+.hero{padding:54px 28px 42px;background:radial-gradient(circle at 15% 10%,#fdeef3,transparent 45%),radial-gradient(circle at 85% 0,#e8f5f2,transparent 42%),#fff;border:1px solid #eadfc8;border-radius:28px;box-shadow:0 18px 45px rgba(91,42,134,.10);margin-top:18px}
+.hero h1,h2{font-family:'Playfair Display',serif}
+.hero h1 em{color:#b7791f}
+.eyebrow{letter-spacing:3px;text-transform:uppercase;font-size:12px;font-weight:800;color:#b7791f}
+.hero-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+.btn.secondary{background:#fff;color:#5b2a86;border:2px solid #d9c7ef}
+.card{border-radius:20px;box-shadow:0 10px 28px rgba(51,48,42,.08)}
+.feature h3{font-family:'Playfair Display',serif;color:#5b2a86}
+.collection-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin-top:18px}
+.collection{background:#fff;border:1px solid #efe3cf;border-top:5px solid #c98a0b;border-radius:18px;padding:20px}
+.collection h3{font-family:'Playfair Display',serif;color:#5b2a86}
+.bio-card{background:#fff;border:1px solid #eadfc8;border-left:6px solid #c98a0b;border-radius:20px;padding:28px;box-shadow:0 12px 32px rgba(91,42,134,.08)}
+.bio-card p{margin-top:12px}
