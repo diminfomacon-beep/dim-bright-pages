@@ -229,3 +229,7 @@ header.site nav a{font-size:17px;padding:9px 18px}
   header.site nav{padding-top:16px}
   header.site nav a{font-size:13px;padding:6px 10px}
 }
+
+/* Dana Jan1 10:31pm: banner text/elements down to center, buttons stay at flowers/books edge */
+header.site .brand{margin-top:auto}
+header.site nav{margin-top:auto}
